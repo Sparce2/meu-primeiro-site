@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>loja text game </title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #111;
+            color: white; 
+        }
+
+        header {
+            background-color: #000;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        nav a {
+            color: #0f8;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .card {
+            background-color: #222;
+            padding: 20px;
+            border-radius: 10px;
+            width: 200px;
+        }
+
+        footer {
+            background-color: #000;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .botao {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #0f8;
+            color: #111;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>loja text game</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section id="jogo ps2">
+        <h2> essa e so o começo da minha loja</h2>
+        <p>meus jogos são os melhores tem ps2 ps4 e jogo de pc</p>
+    </section>
+
+
+    <section id="produtos">
+        <h2> jogo bons variados</h2>
+
+        <div class="card">
+            <div>
+            <h3>monster hunter</h3>
+                <P>R$120</P>
+                <a href="https://krunker.io/?game=BRZ:zeeie">entrar</a>
+
+            </div>
+
+            <div class="card">
+              <h3>resident evil 4</h3>
+                <P>R$150</P>
+            </div>
+
+            <div class="card">
+            <h3>call of duty</h3>
+               <P>R$200</P>
+            </div>
+        </div>
+    </section>
+
+    <search>
+            <h2>contato</h2>
+            <a class="botao" href="https://wa.me/87988270837/" onclick="agendar()">agende pelo watsz</a>
+    </search>
+
+    <footer>
+        <P>jogo de criaçao</P> <p>coisas aleatoria</p>
+        <p>texte para ver </p>
+
+    </footer>
+
+    <footer>
+        <p>&copy; 2024 loja text game. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        function agendar() {
+            alert("Agendamento realizado! Entraremos em contato em breve.");
+        }
+    </script>
+
+</body>
+</html>
